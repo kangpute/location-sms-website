@@ -151,6 +151,23 @@
     #features .card .icon{grid-column:1;grid-row:1}
     #features .card h3{grid-column:2;grid-row:1;margin:0;align-self:center}
     #features .card p{grid-column:1 / -1;grid-row:2;margin-top:8px}
+  
+    /* YouTube playlist */
+    .youtube-card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;align-items:center;max-width:960px;margin:0 auto;padding:24px;border:1px solid var(--line);border-radius:20px;background:#fff}
+    .youtube-cover{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#102033;line-height:0}
+    .youtube-cover img{display:block;width:100%;height:100%;object-fit:cover}
+    .youtube-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:68px;height:48px;border-radius:14px;background:#f03;color:#fff;font-size:25px;line-height:1;box-shadow:0 6px 20px #0004;transition:background .15s}
+    .youtube-cover:hover .youtube-play{background:#c00}
+    .youtube-cover:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+    .youtube-copy h3{font-size:24px;line-height:1.35;margin:0 0 12px}
+    .youtube-copy p{margin:0;color:var(--muted)}
+    .youtube-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+    .youtube-actions a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+    @media(max-width:760px){
+      .youtube-card{grid-template-columns:1fr;gap:20px;padding:18px;border-radius:17px}
+      .youtube-copy h3{font-size:22px}
+      .youtube-actions{gap:10px;margin-top:16px}
+    }
   </style>
 </head>
 <body>
@@ -171,6 +188,18 @@
       <article class="highlight-card"><h3>跨語言溝通</h3><p>可設定將中文、日文或韓文簡訊自動翻譯成英文後傳送，讓溝通不受語言限制。</p></article>
       <article class="highlight-card"><h3>隨時報平安</h3><p>長輩外出、獨居或獨自旅行時，隨時將目前位置告訴家人，讓關心你的人更安心。</p></article>
     </div><p class="safety-note">位置簡訊是分享位置與聯繫親友的輔助工具，無法取代當地緊急救援服務。如遇立即危險，請立刻撥打當地緊急救援電話。</p></div></section>
+    <section class="section" id="youtube"><div class="wrap">
+      <div class="section-head"><h2>觀看使用情境影片</h2><p>更多使用方式與情境，請看影片。</p></div>
+      <div class="youtube-card">
+        <a class="youtube-cover" href="https://www.youtube.com/playlist?list=PLSKxJV9Nj-cE" target="_blank" rel="noopener noreferrer" aria-label="在 YouTube 開啟位置簡訊使用情境播放清單（另開新分頁）">
+          <img src="https://i.ytimg.com/vi/lhJJnq1QM6E/hqdefault.jpg?sqp=-oaymwExCNACELwBSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYHyAjKH8wDw==&amp;rs=AOn4CLDEcazynHyihkruDhShsNWhBYNfhA" alt="位置簡訊使用情境播放清單封面" width="336" height="188" loading="lazy" decoding="async">
+          <span class="youtube-play" aria-hidden="true">▶</span>
+        </a>
+        <div class="youtube-copy"><h3>位置簡訊使用情境</h3><p>從機場接送、旅行報平安到記錄停車位置，看看位置簡訊如何幫上忙。</p>
+          <div class="youtube-actions"><a class="primary" href="https://www.youtube.com/playlist?list=PLSKxJV9Nj-cE" target="_blank" rel="noopener noreferrer">觀看播放清單</a><a class="secondary" href="https://www.youtube.com/@Location-SMS" target="_blank" rel="noopener noreferrer">前往 YouTube 頻道</a></div>
+        </div>
+      </div>
+    </div></section>
     <section class="section" id="guide"><div class="wrap"><div class="section-head"><h2>三步驟，分享目前位置</h2><p>下載並安裝後即可使用，不需註冊或登入。</p></div><div class="steps"><div class="step"><h3>開啟 App</h3><p>允許 App 在使用期間取得你的位置。</p></div><div class="step"><h3>確認位置</h3><p>查看地址與地圖，確認位置是否正確。</p></div><div class="step"><h3>傳送簡訊</h3><p>選擇聯絡人，透過手機內建的簡訊功能傳送。</p></div></div></div></section>
     
     <section class="section" id="faq"><div class="wrap"><div class="section-head"><h2>常見問題</h2></div><div class="faq"><details><summary>什麼時候會用到位置簡訊 App？</summary><p>與親友聯繫、約會碰面、接送、訂餐、叫代駕、旅遊、外出求助或記錄停車地點時，都可以使用。也能將喜歡的餐廳與景點位置傳給自己，方便日後查找。透過簡訊快速分享位置，讓對方使用座標導航，更快找到你。</p></details><details><summary>自動取得的地址不準確，該怎麼辦？</summary><p>定位可能會有誤差，例如顯示成鄰居的地址。這時可以選擇「手動輸入」，輸入正確地址並傳送一次。之後再次使用時，系統就會優先採用這個地址。</p></details><details><summary>收件人也需要安裝 App 嗎？</summary><p>不需要。對方會收到一般簡訊，點選簡訊中的地圖連結即可查看位置。</p></details><details><summary>傳送簡訊需要付費嗎？</summary><p>App 本身不收取簡訊費用，但你的電信業者可能會依照門號資費方案收費。</p></details><details><summary>為什麼需要開啟位置權限？</summary><p>App 需要位置權限，才能取得你想分享的目前位置。你可以隨時前往 iPhone 的「設定」管理權限。</p></details></div></div></section>
